@@ -482,7 +482,6 @@ window.BOOKED_DATA = Object.freeze({
   author: "M. L. Rio",
   country: "United States",
   published: 2017,
-  current: true,
   meetingDate: "2026-10-25",
   meetingTime: "16:00",
   pages: 368,
@@ -490,6 +489,22 @@ window.BOOKED_DATA = Object.freeze({
   pageSourceUrl: "https://us.macmillan.com/books/9781250095300/ifwewerevillains",
   tags: ["Dark Academia", "Mystery", "Literary Fiction"],
   note: "At an elite conservatory, seven Shakespeare students are drawn into a murder that leaves one of them to tell the story a decade later."
+},
+{
+  year: 2026,
+  month: "November",
+  title: "The Talented Mr. Ripley",
+  author: "Patricia Highsmith",
+  country: "United States",
+  published: 1955,
+  current: true,
+  meetingDate: "2026-11-29",
+  meetingTime: "16:00",
+  pages: 290,
+  pageSourceName: "Coward-McCann English first edition (1955)",
+  pageSourceUrl: "https://en.wikipedia.org/wiki/The_Talented_Mr._Ripley",
+  tags: ["Psychological Thriller", "Crime Fiction", "Queer Literature"],
+  note: "Tom Ripley is sent to Italy to bring a wealthy young man home, beginning a seductive and unsettling tale of identity, desire, and deception."
 }
   ],
 
