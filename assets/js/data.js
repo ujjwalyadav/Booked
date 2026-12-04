@@ -497,7 +497,6 @@ window.BOOKED_DATA = Object.freeze({
   author: "Patricia Highsmith",
   country: "United States",
   published: 1955,
-  current: true,
   meetingDate: "2026-11-29",
   meetingTime: "16:00",
   pages: 290,
@@ -505,6 +504,26 @@ window.BOOKED_DATA = Object.freeze({
   pageSourceUrl: "https://en.wikipedia.org/wiki/The_Talented_Mr._Ripley",
   tags: ["Psychological Thriller", "Crime Fiction", "Queer Literature"],
   note: "Tom Ripley is sent to Italy to bring a wealthy young man home, beginning a seductive and unsettling tale of identity, desire, and deception."
+},
+{
+  year: 2027,
+  month: "January",
+  title: "The Brothers Karamazov",
+  author: "Fyodor Dostoevsky",
+  country: "Russia",
+  published: 1880,
+  current: true,
+  meetingDate: "2027-01-24",
+  meetingTime: "16:00",
+  pages: 840,
+  pageSourceName: "Russian original text, 1880 first publication",
+  pageSourceUrl: "https://ru.wikisource.org/wiki/%D0%91%D1%80%D0%B0%D1%82%D1%8C%D1%8F_%D0%9A%D0%B0%D1%80%D0%B0%D0%BC%D0%B0%D0%B7%D0%BE%D0%B2%D1%8B_(%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9)",
+  tags: ["Russian Literature", "Philosophical Novel", "Family Saga"],
+  note: "Three brothers and their father are drawn into a crisis of faith, family conflict, and moral responsibility in Dostoevsky's final novel.",
+  openAccess: {
+    url: "https://ru.wikisource.org/wiki/%D0%91%D1%80%D0%B0%D1%82%D1%8C%D1%8F_%D0%9A%D0%B0%D1%80%D0%B0%D0%BC%D0%B0%D0%B7%D0%BE%D0%B2%D1%8B_(%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9)",
+    verifiedOn: "2026-12-04"
+  }
 }
   ],
 
